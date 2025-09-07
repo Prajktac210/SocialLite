@@ -1,11 +1,9 @@
-
-const responder =(res,data=null,status=200,sucess=true,message="i'm a default message")=>{
-    return res.status(status).json({
+const responder = (res, data = null, status = 200, success = true, message = "i am default message") => {
+   return  res.status(status).json({
         data,
-        status,
-        sucess,
-        message,
-        
+        success,
+        message
     })
 }
-export default responder;
+
+export default responder
